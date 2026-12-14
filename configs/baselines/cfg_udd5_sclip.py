@@ -1,2 +1,2 @@
 _base_ = '../cfg_udd5.py'
-model = dict(model_type='SCLIP', feature_up=False, cls_token_lambda=0)
+model = dict(model_type='SCLIP', feature_up=False, cls_token_lambda=0, ignore_residual=False)
