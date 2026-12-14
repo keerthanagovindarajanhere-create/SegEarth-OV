@@ -6,7 +6,7 @@ matplotlib==3.8.4
 mmcv==2.1.0
 mmengine==0.10.4
 mmsegmentation==1.2.2
-numpy==2.0.0
+numpy==1.26.4
 opencv_python==4.6.0.66
 opencv_python_headless==4.8.0.76
 openpyxl==3.1.5
